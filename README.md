@@ -13,4 +13,4 @@
 
 ---
 
-<p align="center">© 2026 Mokaarom Initiative · Powered by Nuvic (Noor Unified Ventures of Innovation & Complex Organization)</p>
+<p align="center">© 2026 Mokaarom · Powered by nuvic.org (Noor Unified Ventures of Innovation & Complex Organization)</p>
