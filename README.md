@@ -13,38 +13,4 @@
 
 ---
 
-## 🌍 About Mokaarom
-Mokaarom is a **global initiative by Nuvic** dedicated to breaking barriers in technology through:
-- Open source contribution
-- Mentorship programs
-- World-class education
-
-We connect developers, designers, and innovators from **50+ countries** to collaborate and build impactful projects.
-
----
-
-## 🚀 Get Started
-<p align="center">
-  <a href="https://github.com/mokaarom"><img src="https://img.shields.io/badge/Start-Contributing-red?style=for-the-badge&logo=git"/></a>
-</p>
-
-1. **Explore Projects** – Browse repositories and find something that excites you.
-2. **Join the Community** – Connect via GitHub, Facebook, or Reddit.
-3. **Contribute & Learn** – Submit PRs, join discussions, and grow your portfolio.
-
----
-
-## 🤝 Contact
-
-<p align="center">
-For partnerships, collaborations, or questions:
-</p>
-
-<p align="center">
-📧 mokaarom@nuvic.org
-</p>
-
-
----
-
 <p align="center">© 2026 Mokaarom Initiative · Powered by Nuvic (Noor Unified Ventures of Innovation & Complex Organization)</p>
