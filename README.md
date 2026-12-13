@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/e49c8666-59dd-4ee0-a3fb-29f0ab11c8bb" />
+  <img width="128" height="128" alt="image" src="profile/logo.svg" />
 </p>
 
 <h1 align="center">Mokaarom</h1>
@@ -16,9 +16,9 @@
 
 ## 🌍 About Mokaarom
 Mokaarom is a **global initiative by Nuvic** dedicated to breaking barriers in technology through:
-- Open source contribution  
-- Mentorship programs  
-- World-class education  
+- Open source contribution
+- Mentorship programs
+- World-class education
 
 We connect developers, designers, and innovators from **50+ countries** to collaborate and build impactful projects.
 
@@ -29,20 +29,20 @@ We connect developers, designers, and innovators from **50+ countries** to colla
   <a href="https://github.com/mokaarom"><img src="https://img.shields.io/badge/Start-Contributing-red?style=for-the-badge&logo=git"/></a>
 </p>
 
-1. **Explore Projects** – Browse repositories and find something that excites you.  
-2. **Join the Community** – Connect via GitHub, Facebook, or Reddit.  
-3. **Contribute & Learn** – Submit PRs, join discussions, and grow your portfolio.  
+1. **Explore Projects** – Browse repositories and find something that excites you.
+2. **Join the Community** – Connect via GitHub, Facebook, or Reddit.
+3. **Contribute & Learn** – Submit PRs, join discussions, and grow your portfolio.
 
 ---
 
 ## 🤝 Contact
 
 <p align="center">
-For partnerships, collaborations, or questions:  
+For partnerships, collaborations, or questions:
 </p>
 
 <p align="center">
-📧 mokaarom@nuvic.org  
+📧 mokaarom@nuvic.org
 </p>
 
 

@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/e49c8666-59dd-4ee0-a3fb-29f0ab11c8bb" />
+  <img width="128" height="128" alt="image" src="logo.svg" />
 </p>
 
 <h1 align="center">Mokaarom</h1>
