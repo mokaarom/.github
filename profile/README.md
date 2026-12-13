@@ -1,8 +1,7 @@
 <p align="center">
-  <img width="128" height="128" alt="image" src="logo.svg" />
+  <img width="562" height=2568" alt="image" src="logo.svg" />
 </p>
 
-<h1 align="center">Mokaarom</h1>
 <p align="center"><i>Empowering the Open Source Generation</i></p>
 
 <p align="center">
